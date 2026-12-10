@@ -1,0 +1,35 @@
+name: New by policy
+description: A capability adopted or mandated by maintainer policy — no code delivered yet
+labels: ["new policy requirement"]
+body:
+  - type: textarea
+    id: capability
+    attributes:
+      label: Requested capability
+      description: The proposed outcome, not just an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Need and impact
+      description: What becomes possible or less costly, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: policy
+    attributes:
+      label: Policy evidence
+      description: Link the recorded policy proposal or adoption. Authorship alone does not establish policy.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes that establish success.
+  - type: textarea
+    id: related
+    attributes:
+      label: Related and out of scope
+      description: Dependencies, related issues, and work deliberately excluded.
