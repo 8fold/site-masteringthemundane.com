@@ -1,0 +1,30 @@
+name: Annoying
+description: What was promised does not happen, but a workaround exists — or minor friction
+labels: ["annoying"]
+body:
+  - type: textarea
+    id: promised
+    attributes:
+      label: What was promised
+      description: The documented or reasonably expected behavior, and what establishes that expectation.
+    validations:
+      required: true
+  - type: textarea
+    id: delivered
+    attributes:
+      label: What was delivered
+      description: The observed behavior, including the friction. State whether it was reported, reproduced, or otherwise verified.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: The workaround
+      description: How the outcome is achieved today despite the defect, or why the friction is minor.
+    validations:
+      required: true
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Relevant issues, PRs, or prerequisites.
