@@ -1,0 +1,35 @@
+name: Accessibility
+description: A friction for users assistive technologies, low-performing devices, or experiencing WCAG gaps
+labels: ["security/accessibility"]
+body:
+  - type: textarea
+    id: barrier
+    attributes:
+      label: The barrier
+      description: What is inaccessible, and for whom? State the assistive technology, input mode, or standard involved where known.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What accessible behavior should occur, and what establishes that expectation (WCAG criterion, platform convention)?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Steps and environment to experience the barrier. State any reproduction limits.
+    validations:
+      required: true
+  - type: textarea
+    id: impact_workaround
+    attributes:
+      label: Impact and workaround
+      description: Who is blocked or slowed, and is there a workaround?
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Relevant issues, PRs, or prerequisites.
