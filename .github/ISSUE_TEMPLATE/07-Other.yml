@@ -1,0 +1,29 @@
+name: Other
+description: Anything the primary categories do not cover — carries its own label choice
+body:
+  - type: dropdown
+    id: secondary
+    attributes:
+      label: Secondary category
+      description: The non-primary label this issue carries (docs/issue-triage.md). Choose the closest; none of these affect priority ordering on their own.
+      multiple: false
+      options:
+        - Tracking (strategic epic, discovery, or umbrella initiative)
+        - Documentation
+        - Dependencies
+        - GitHub Actions
+        - None of these
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: The issue
+      description: What it is, why it matters, and what done looks like.
+    validations:
+      required: true
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Relevant issues, PRs, or prerequisites.
