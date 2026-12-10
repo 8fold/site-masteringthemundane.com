@@ -1,0 +1,30 @@
+name: Broken
+description: What was promised does not happen, and there is no workaround
+labels: ["broken"]
+body:
+  - type: textarea
+    id: promised
+    attributes:
+      label: What was promised
+      description: The documented or reasonably expected behavior, and what establishes that expectation.
+    validations:
+      required: true
+  - type: textarea
+    id: delivered
+    attributes:
+      label: What was delivered
+      description: The observed behavior. State whether it was reported, reproduced, or otherwise verified.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Steps, input, relevant versions, and environment. Safe evidence only — no credentials or sensitive logs. State any reproduction limits.
+    validations:
+      required: true
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Relevant issues, PRs, or prerequisites.
