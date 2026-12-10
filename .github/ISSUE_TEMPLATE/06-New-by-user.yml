@@ -1,0 +1,28 @@
+name: New by user
+description: A capability requested without maintainer policy adoption — no code delivered yet
+labels: ["new user request"]
+body:
+  - type: textarea
+    id: capability
+    attributes:
+      label: Requested capability
+      description: The proposed outcome, not just an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Need and impact
+      description: What becomes possible or less costly, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Existing ways to achieve the outcome and their trade-offs.
+  - type: textarea
+    id: related
+    attributes:
+      label: Related and out of scope
+      description: Dependencies, related issues, and work deliberately excluded.
