@@ -1,0 +1,28 @@
+name: Refactoring / Re-engineering
+description: Structure improvements with minimal behavior changes
+labels: ["refactor/re-engineer"]
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: The change
+      description: The structural improvement, with behavior change kept minimal. Distinguish refactoring (observable behavior preserved) from re-engineering (behavior or explicit contracts change).
+    validations:
+      required: true
+  - type: textarea
+    id: current_state
+    attributes:
+      label: Current state
+      description: The code, tooling, or process being changed. "Nothing exists yet" belongs in a New template instead.
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk and verification
+      description: What breaks if the change is wrong, and how is it verified or reversed?
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Blockers, related issues, and relevant versions or milestones.
